@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Automatic Timetable Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form">
+  <label>Number of Teachers (N)</label>
+  <input type="number" id="teachers" min="1">
+
+  <label>Number of Divisions (X)</label>
+  <input type="number" id="divisions" min="1">
+
+  <label>Teacher–Subject Mapping</label>
+  <input type="text" id="teacherSubject"
+    placeholder="Amit-Maths, Neha-Science, Rohit-English">
+
+  <button onclick="generateTimetable()">Generate Timetable</button>
+</div>
+
+<div class="filter">
+  <input type="text" id="searchValue"
+    placeholder="Search Teacher or Subject">
+  <button onclick="filterTimetable()">Update Timetable</button>
+</div>
+
+<div id="output"></div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
